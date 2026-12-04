@@ -1,6 +1,6 @@
 {
   "name": "@next2d/view-generator",
-  "version": "4.1.2",
+  "version": "4.1.3",
   "description": "Generate the View class required for routing.",
   "author": "Toshiyuki Ienaga<ienaga@next2d.app>",
   "license": "MIT",
@@ -14,7 +14,7 @@
     "view-generator"
   ],
   "scripts": {
-    "lint": "eslint src/index.ts",
+    "lint": "oxlint --type-aware src",
     "release": "tsc"
   },
   "files": [
@@ -28,14 +28,10 @@
     "@next2d/view-generator": "dist/index.js"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.72.1",
-    "eslint": "^10.14.0",
-    "eslint-plugin-unused-imports": "^4.4.1",
-    "globals": "^17.14.0",
-    "typescript": "^6.0.3"
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@types/node": "^26.6.11",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7.0.2"
   }
 }
