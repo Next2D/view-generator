@@ -16,25 +16,25 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           registry-url: "https://registry.npmjs.org"
       - run: npm install -g npm@latest
       - run: npm install
-      - run: npx eslint ./src/**/*.ts
+      - run: npm run lint
 
   windows-browser-test:
     runs-on: windows-latest
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           registry-url: "https://registry.npmjs.org"
       - run: npm install -g npm@latest
       - run: npm install
-      - run: npx eslint ./src/**/*.ts
+      - run: npm run lint
